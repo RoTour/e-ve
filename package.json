@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "bun src/bot.ts",
-    "dev": "bun src/bot.ts",
+    "dev": "bun --watch src/bot.ts",
     "build": "bun build src/*.ts --compile --outfile=.bin/eve"
   },
   "dependencies": {
